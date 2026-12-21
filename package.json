@@ -31,6 +31,6 @@
   "homepage": "https://github.com/stephenforte/greek-gods-family-tree#readme",
   "devDependencies": {
     "jsdom": "^26.1.0",
-    "vitest": "^3.2.4"
+    "vitest": "^4.1.11"
   }
 }
