@@ -39,7 +39,7 @@ Coverage includes data integrity, taxonomy helpers, HTML escaping, and Family Tr
 | Clickjacking / unexpected embeds | `Content-Security-Policy` meta restricts scripts to `'self'` and blocks framing |
 | Modal focus leaks | Focus trap + Escape + restore previous focus |
 
-Run `npm run security:audit` after dependency changes.
+Run `npm run security:audit` after dependency changes. The audit covers the Vitest/jsdom toolchain; the published site has no npm runtime dependencies.
 
 ## Project structure
 
